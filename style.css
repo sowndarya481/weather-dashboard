@@ -1,0 +1,345 @@
+/* ===========================
+   Weather Dashboard
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+
+    padding:20px;
+
+}
+
+/* Container */
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+
+}
+
+/* Weather Card */
+
+.weather-card{
+
+    width:100%;
+    max-width:520px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0 8px 30px rgba(0,0,0,.25);
+
+    border:1px solid rgba(255,255,255,.2);
+
+}
+
+/* Heading */
+
+.weather-card h1{
+
+    font-size:45px;
+
+    margin-bottom:25px;
+
+}
+
+/* Search */
+
+.search-box{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:25px;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    outline:none;
+
+}
+
+.search-box button{
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:15px 25px;
+
+    background:#0077ff;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.search-box button:hover{
+
+    background:#005edc;
+
+    transform:scale(1.05);
+
+}
+
+/* City Name */
+
+#cityName{
+
+    margin-top:10px;
+
+    margin-bottom:15px;
+
+    font-size:36px;
+
+}
+
+/* Weather Icon */
+
+#weatherIcon{
+
+    width:120px;
+
+    height:120px;
+
+}
+
+/* Temperature */
+
+#temperature{
+
+    font-size:70px;
+
+    font-weight:700;
+
+    margin:10px 0;
+
+}
+
+/* Description */
+
+#description{
+
+    font-size:24px;
+
+    text-transform:capitalize;
+
+    margin-bottom:25px;
+
+}
+
+/* Weather Grid */
+
+.weather-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+}
+
+/* Individual Cards */
+
+.info-box{
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    transition:.3s;
+
+}
+
+.info-box:hover{
+
+    transform:translateY(-6px);
+
+    background:rgba(255,255,255,.25);
+
+}
+
+.info-box h4{
+
+    font-size:18px;
+
+    margin-bottom:10px;
+
+}
+
+.info-box p{
+
+    font-size:24px;
+
+    font-weight:600;
+
+}
+
+/* Sunrise & Sunset */
+
+.sun-time{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:25px;
+
+    font-size:18px;
+
+}
+
+/* Updated */
+
+#updatedTime{
+
+    margin-top:20px;
+
+    font-size:16px;
+
+    opacity:.9;
+
+}
+
+/* Loading */
+
+#loading{
+
+    margin-top:20px;
+
+    font-size:20px;
+
+}
+
+/* Error */
+
+#error{
+
+    color:#ffdddd;
+
+    background:#d63031;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    margin-top:15px;
+
+    font-weight:600;
+
+}
+
+/* Hidden */
+
+.hidden{
+
+    display:none;
+
+}
+
+/* Mobile */
+
+@media(max-width:600px){
+
+    .weather-card{
+
+        padding:20px;
+
+    }
+
+    .weather-card h1{
+
+        font-size:32px;
+
+    }
+
+    #cityName{
+
+        font-size:28px;
+
+    }
+
+    #temperature{
+
+        font-size:55px;
+
+    }
+
+    #description{
+
+        font-size:20px;
+
+    }
+
+    .weather-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .sun-time{
+
+        flex-direction:column;
+
+        gap:10px;
+
+    }
+
+    .search-box{
+
+        flex-direction:column;
+
+    }
+
+    .search-box button{
+
+        width:100%;
+
+    }
+
+}

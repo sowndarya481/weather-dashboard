@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="weather-card">
+
+        <h1>🌤 Weather Dashboard</h1>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name">
+
+            <button id="searchBtn">
+
+                Search
+
+            </button>
+
+        </div>
+
+        <div id="loading" class="hidden">
+
+            Loading weather...
+
+        </div>
+
+        <div id="error" class="hidden"></div>
+
+        <div id="weatherCard" class="hidden">
+
+            <h2 id="cityName"></h2>
+
+            <img
+                id="weatherIcon"
+                alt="Weather Icon">
+
+            <h1 id="temperature"></h1>
+
+            <p id="description"></p>
+
+            <div class="weather-grid">
+
+                <div class="info-box">
+
+                    <h4>🤗 Feels Like</h4>
+
+                    <p id="feelsLike"></p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h4>💧 Humidity</h4>
+
+                    <p id="humidity"></p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h4>🌬 Wind</h4>
+
+                    <p id="wind"></p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h4>📈 Pressure</h4>
+
+                    <p id="pressure"></p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h4>👁 Visibility</h4>
+
+                    <p id="visibility"></p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h4>🌡 Max / Min</h4>
+
+                    <p id="tempRange"></p>
+
+                </div>
+
+            </div>
+
+            <div class="sun-time">
+
+                <p id="sunrise"></p>
+
+                <p id="sunset"></p>
+
+            </div>
+
+            <p id="updatedTime"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
